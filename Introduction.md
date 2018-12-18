@@ -1,8 +1,7 @@
 Projet Java Number MasterMind
 
+Introduction
 
-Choix technique Client / Serveur
+Dans le cadre du cours de développement informatique orienté objet de deuxième année portant sur le langage Java, il nous est demandé de réaliser une application, un jeu ou autre logiciel dans ce langage.
 
-Application « Number MasterMind » Règles de base
-
-Le MasterMind de base se joue par 2. L’un choisit une combinaison de 4 couleurs parmi 6 couleurs possibles (il peut prendre plusieurs fois les mêmes) L’autre a un certain nombre de tentatives possibles pour trouver la bonne combinaison Après chaque tentatives le joueur qui a choisi la combinaison met un pion blanc pour chaque couleur étant dans la combinaison mais pas à la bonne place, un pion rouge pour chaque couleur étant dans la combinaison et à la bonne place et si une couleur n’y est pas, on laisse un vide à la place du pion. La partie se termine donc lorsque le chercheur possède 4 pions rouge, donc la bonne combinaison. S’il n’arrive pas à trouver la combinaison au bout de toutes les tentatives, C’est l’autre joueur qui gagne.
+Nous devons y implémenter l’utilisation des sockets ou d’une base de données, ainsi qu’une interface graphique et d’une interface en console. Nous avons donc décidé de réaliser un jeu de Mastermind contre un adversaire en réseau grâce aux sockets avec également un mode Solo (avec le choix de niveaux) et un mode où l’on peut jouer contre l’ordinateur qui sera capable de trouver la combinaison aussi vite que vous et donc de vous battre. 
