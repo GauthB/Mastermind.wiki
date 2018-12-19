@@ -1,9 +1,9 @@
 
 ***
 
-Télécharger ce fichier .jar pour pouvoir jouer au Number-Mastermind:
-[Downland](https://github.com/GauthB/Mastermind/blob/master/Number_Mastermin.jar?raw=true)
+Télécharger ce fichier .jar pour pouvoir jouer au Number_Mastermind:
+[Number_Mastermind](https://github.com/GauthB/Mastermind/blob/master/Number_Mastermin.jar?raw=true)
 
-fdgd
+Ensuite, faites double clic sur Number_Mastermib.jar
 
 ***
