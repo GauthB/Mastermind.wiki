@@ -1,1 +1,1 @@
-****Welcome to the Number_Mastermind wiki!****
+### **Welcome to the Number_Mastermind wiki!**
