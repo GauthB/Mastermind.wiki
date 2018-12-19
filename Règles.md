@@ -19,7 +19,7 @@ o	Hard = 5 tentatives
 
 ***
 
-### Multi
+### Multiplayer
 
 -	Les 2 joueurs sont connectés en réseau sur 2 appareils différents mais sur le même réseau.
 -	L’application génère aléatoirement la combinaison de 4 chiffres (elle est la même pour les 2 joueurs !!) 
