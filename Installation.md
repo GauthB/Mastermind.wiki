@@ -1,5 +1,5 @@
 
-Download# 
+# Download
 ***
 
 Télécharger ce fichier .jar pour pouvoir jouer au Number_Mastermind:
