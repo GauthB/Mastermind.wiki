@@ -43,4 +43,6 @@ Après toutes ses étapes, vous pourrez lancer le jeu correctement!
 `Ce type de fichier risque d'endommager votre ordinateur. `
 `Voulez-vous vraiment enregistrer Number_Mastermind.jar?`
 
-Ne vous inquiétez pas! `Enregistrer` quand même! 
+Ne vous inquiétez pas!
+
+`Enregistrer` quand même! 
