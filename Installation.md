@@ -15,3 +15,11 @@ Ensuite, faites double clic sur le fichier "Number_Mastermib.jar".
 En ouvrant le dossier, dirigez-vous vers le package “main".
 
 Ensuite, exécutez le ficher “MainMastermind.java“ et le jeu se lancera en console et en interface graphique.
+
+***
+## Des problèmes en exécutant le jeu?
+### Problèmes de java JDK?
+[Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
+
+### Problèmes de sécurité sur Mac?
