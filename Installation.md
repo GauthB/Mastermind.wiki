@@ -19,8 +19,13 @@ Ensuite, exécutez le ficher “MainMastermind.java“ et le jeu se lancera en c
 ***
 ## Des problèmes en exécutant le jeu?
 ### Problèmes de java JDK?
-Vous devez télécharger la bonne version de java sur votre pc! cela n'influencera aucun changement à votre ordinateur, pas de panique!
+Vous devez télécharger la version de java JDK sur votre pc! Cela n'influencera aucun changement à votre ordinateur, pas de panique!
+
+Voici le lien où vous trouverez le java JDK:
 [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-
+1. * Java SE Development Kit 8u191
+1. * Acceptez _"Accept license agreement"_ (prenez la version correspondante à votre ordinateur)
+1. * Exécutez le fichier téléchargé et s'installer java JDK
+Après toutes ses étapes, vous pourrez lancer le jeu correctement!
 ### Problèmes de sécurité sur Mac?
