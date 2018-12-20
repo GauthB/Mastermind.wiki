@@ -1,7 +1,7 @@
 ## Comment y jouer?
 ***
 
-### Simplement télécharger le jeu
+### Simplement en téléchargeant le jeu
 
 Télécharger ce fichier pour pouvoir jouer au Number_Mastermind:
 [Download](https://github.com/GauthB/Mastermind/blob/master/Number_Mastermin.jar?raw=true)
@@ -10,6 +10,7 @@ Ensuite, faites double clic sur le fichier "Number_Mastermib.jar"
 
 
 ***
-### L'exécuter avec Eclipse
-***
-fjhj
+### Ou en exécutant Eclipse
+
+En ouvrant le dossier, dirigez-vous vers le package “main".
+Ensuite, ouvrez le ficher MainMastermind
