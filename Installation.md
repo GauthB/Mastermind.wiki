@@ -31,6 +31,7 @@ Voici le lien où vous trouverez le java JDK:
 Après toutes ses étapes, vous pourrez lancer le jeu correctement!
 
 ### Problèmes de sécurité sur Mac?
+`Impossible d’ouvrir « Number_Mastermin-3.jar », car cette app provient d’un développeur non identifié.`
 
 1. Préférences système
 1. Sécurité et confidentialité
