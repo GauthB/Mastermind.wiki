@@ -24,8 +24,9 @@ Vous devez télécharger la version de java JDK sur votre pc! Cela n'influencera
 Voici le lien où vous trouverez le java JDK:
 [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-1. * Java SE Development Kit 8u191
-1. * Acceptez _"Accept license agreement"_ (prenez la version correspondante à votre ordinateur)
-1. * Exécutez le fichier téléchargé et s'installer java JDK
+1. Java SE Development Kit 8u191
+1. Acceptez _"Accept license agreement"_ (prenez la version correspondante à votre ordinateur)
+1. Exécutez le fichier téléchargé et s'installer java JDK
+
 Après toutes ses étapes, vous pourrez lancer le jeu correctement!
 ### Problèmes de sécurité sur Mac?
