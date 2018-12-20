@@ -25,7 +25,7 @@ Voici le lien où vous trouverez le java JDK:
 [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 1. Java SE Development Kit 8u191
-1. Acceptez _"Accept license agreement"_ (prenez la version correspondante à votre ordinateur)
+1. Acceptez _"Accept license agreement"_ (Prenez la version correspondante à votre ordinateur)
 1. Exécutez le fichier téléchargé et installez java JDK
 
 Après toutes ses étapes, vous pourrez lancer le jeu correctement!
@@ -42,3 +42,5 @@ Après toutes ses étapes, vous pourrez lancer le jeu correctement!
 
 `Ce type de fichier risque d'endommager votre ordinateur. `
 `Voulez-vous vraiment enregistrer Number_Mastermind.jar?`
+
+Ne vous inquiétez pas! `Enregistrer` quand même! 
