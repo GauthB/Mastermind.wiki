@@ -37,3 +37,8 @@ Après toutes ses étapes, vous pourrez lancer le jeu correctement!
 1. Général
 1. Ouvrir quand même (En bas à droite)
 1. Ouvrir
+
+### Problèmes de sécurité sur Windows?
+
+`Ce type de fichier risque d'endommager votre ordinateur. `
+`Voulez-vous vraiment enregistrer Number_Mastermind.jar?`
