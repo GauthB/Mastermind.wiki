@@ -19,6 +19,7 @@ Ensuite, exécutez le ficher “MainMastermind.java“ et le jeu se lancera en c
 ***
 ## Des problèmes en exécutant le jeu?
 ### Problèmes de java JDK?
+Vous devez télécharger la bonne version de java sur votre pc! cela n'influencera aucun changement à votre ordinateur, pas de panique!
 [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 
