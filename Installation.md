@@ -45,4 +45,4 @@ Après toutes ses étapes, vous pourrez lancer le jeu correctement!
 
 Ne vous inquiétez pas!
 
-`Enregistrer` quand même! 
+`Enregistrez` le quand même! 
