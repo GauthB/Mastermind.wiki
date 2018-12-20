@@ -26,7 +26,14 @@ Voici le lien où vous trouverez le java JDK:
 
 1. Java SE Development Kit 8u191
 1. Acceptez _"Accept license agreement"_ (prenez la version correspondante à votre ordinateur)
-1. Exécutez le fichier téléchargé et s'installer java JDK
+1. Exécutez le fichier téléchargé et installez java JDK
 
 Après toutes ses étapes, vous pourrez lancer le jeu correctement!
+
 ### Problèmes de sécurité sur Mac?
+
+1. Préférences système
+1. Sécurité et confidentialité
+1. Général
+1. Ouvrir quand même (En bas à droite)
+1. Ouvrir
