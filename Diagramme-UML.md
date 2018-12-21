@@ -1,1 +1,1 @@
-![Diagramme Uml](https://github.com/GauthB/Mastermind/blob/master/UML_MasterMind.jpg)
+![Diagramme Uml](https://github.com/GauthB/Mastermind/blob/master/UML-Mastermind-master.png)
