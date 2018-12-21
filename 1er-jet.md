@@ -54,3 +54,5 @@ o	Si le chiffre n’est pas dans la combinaison -> X
 o	Créer une base de données qui retient les scores (dépend de combien de manche que l’on souhaite faire) (ça peut être un fichier texte) 
 o	Mettre un temps max entre 2 tentatives
 o	Il y aura surement des améliorations ou des modifications en fonction de l’avancement du projet...
+
+
