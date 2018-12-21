@@ -1,19 +1,21 @@
-Projet Java
-Number MasterMind 
+##Projet Java
+##Number MasterMind 
 
-Membres du groupe
+***
+
+###Membres du groupe
 1.	Hermant Thibaut	2TL1
 2.	Bohyn Gauthier	2TL1
 3.	Meyers Humbert	3TL1 (2TL1 pour les cours de 2ème)
+***
+###Lien GitHub	https://github.com/GauthB/Mastermind
+***
+###Choix technique 	Client / Serveur
 
-Lien GitHub	https://github.com/GauthB/Mastermind
+***
 
-Choix technique 	Client / Serveur
-
-
-
-Application « Number MasterMind »
-•	Règles de base
+##Application « Number MasterMind »
+###Règles de base
 
 o	Le MasterMind de base se joue par 2. 
 o	L’un choisit une combinaison de 4 couleurs parmi 6 couleurs possibles (il peut prendre plusieurs fois les mêmes)
@@ -24,18 +26,18 @@ o	S’il n’arrive pas à trouver la combinaison au bout de toutes les tentativ
 
 
 
+***
 
+##Modes
 
-•	Modes
-
-o	Solo 
+###Solo 
 ¬	L’application génère aléatoirement la combinaison de 4 couleurs 
 ¬	Elle corrige elle-même le joueur grâce aux pions de couleurs.
 ¬	Il y a 3 modes possibles :  Facile = 16 tentatives
  Moyen = 12 tentatives  Difficile = 8 tentatives 
 
 
-o	Multi-joueurs 
+###Multi-joueurs 
 ¬	Les 2 joueurs sont connectés en réseau sur 2 appareils différents
 ¬	L’application génère aléatoirement la combinaison de 4 couleurs (elle est la même pour les 2 joueurs)
 ¬	Chaque joueur doit trouver la combinaison le plus rapidement possible car le gagnant est le premier à l’avoir trouvé mais si aucun ne trouve c’est celui qui a finit toutes ces tentatives en premier qui gagne.
@@ -43,16 +45,16 @@ o	Multi-joueurs 
 ¬	Chaque joueur pourra visualiser le jeu de l’autre en direct (donc une possibilité de tricherie 😊)
 
 
-•	Affichage en Console/GUI
+###Affichage en Console/GUI
 o	La combinaison de couleurs est remplacée par des chiffres
 o	Les pions rouges deviennent -> O
  Blancs deviennent -> /
 o	Si le chiffre n’est pas dans la combinaison -> X
 
-•	Améliorations possibles
+###Améliorations possibles
 
 o	Créer une base de données qui retient les scores (dépend de combien de manche que l’on souhaite faire) (ça peut être un fichier texte) 
 o	Mettre un temps max entre 2 tentatives
 o	Il y aura surement des améliorations ou des modifications en fonction de l’avancement du projet...
-
+***
 ![](https://github.com/GauthB/Mastermind/blob/master/1er_jet-UML-Mastermind-master.jpg)
